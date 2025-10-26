@@ -1,0 +1,12 @@
+body {
+    background-color: #f8f9fa;
+}
+
+h1 img {
+    margin-right: 10px;
+}
+
+.card {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
